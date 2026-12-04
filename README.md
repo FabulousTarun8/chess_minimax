@@ -1,0 +1,1 @@
+this is a chess engine made using minimax algorithm
