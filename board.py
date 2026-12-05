@@ -33,7 +33,10 @@ class ChessBoard:
     def square_to_coords(self, square):
             """Convert 'e2' -> (6, 4)"""
             return (8 - int(square[1]), "abcdefgh".index(square[0]))
-    
+
+    def coords_to_square(self, row, col):
+        return "abcdefgh"[col] + str(8 - row)
+
     def make_move(self, start_sq, end_sq):
         """Move piece from start_sq to end_sq and return any captured piece."""
         r1, c1 = self.square_to_coords(start_sq)
